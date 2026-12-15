@@ -47,16 +47,14 @@ class ApiAuthController extends Controller
         return response()->json([
             'success' => true,
             'message' => 'Login berhasil.',
-            'data' => [
                 'token' => $token->plainTextToken,
                 'token_type' => 'Bearer',
                 'user' => [
                     'id' => $user->id,
-                    'nama' => $user->nama,
+                    'name' => $user->nama,
                     'email' => $user->email,
                     'role' => $user->peran,
                 ],
-            ],
         ]);
     }
 
