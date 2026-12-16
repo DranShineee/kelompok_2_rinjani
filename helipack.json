@@ -1,0 +1,9 @@
+{
+  "run": {
+    "before": "chown -R www-data:www-data /var/www/html/storage /var/www/html/public && php artisan storage:link && php artisan migrate --force"
+  },
+  "volume": {
+    "mountPath": "/var/www/html/storage",
+    "size": 10
+  }
+}d
