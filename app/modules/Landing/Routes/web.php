@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Route;
 use Modules\Guide\Http\Controllers\GuideCatalogController;
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('dashboard');
 })->middleware('block.rental')->name('home');
 Route::get('/guide', [GuideCatalogController::class, 'index'])->name('guide');
 Route::get('/guide/{pemandu}', [GuideCatalogController::class, 'show'])->name('guide.detail')->whereNumber('pemandu');
