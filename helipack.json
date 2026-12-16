@@ -1,0 +1,10 @@
+{
+  "run": {
+    "before": "php artisan migrate --force",
+    "port": 8000
+  },
+  "volume": {
+    "mountPath": "/var/www/html/storage",
+    "size": 10
+  }
+}
